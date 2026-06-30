@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0114/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0114/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 護國嘉濟江東王靈籤
+  date: '2015-08-29 02:54:21.142887'
+  source:
+    repository: kanripo
+    path: KR5g0114
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0114_000-ZTDZ.yaml, hash: 'sha256:516b55e00aa6c8fc6d75af15f1e865619eb057b9e1feb5706ed3bb9f7cb012f8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0114_000-ZTDZ.markers.yaml, hash: 'sha256:93155101a99c1e0830dccee8714a760d605fd2f02da6eb71c9a6e7603800bf80'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0114_SJB_000-320843b
+    span:
+    - body
+    - 0
+    - 9167
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:b1b69d7f95a0bb296fd7bc66dbaca709fc0f276bb7bfba907a7aba1caa502319
